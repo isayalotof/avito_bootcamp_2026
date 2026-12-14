@@ -1,0 +1,18 @@
+personal saved recent_views visits last_seen favorite_age viewed position relative_views
+user_last group_views group_count group_recent eligible_seen eligible_fav anchor_lag
+same_loc main_loc loc_share loc_contact_share loc_rank pop_rank pop_score trending
+age last_event last_fav last_msg views viewers revisits favs messages v1 v6 v24 f24 m24
+velocity acceleration conversion recent_conversion co_anchor_cos co_relative co_common
+co_weight co_user_max co_weight_sum cf global_rank cat_rank global_steps switches gap_before
+gap_next fav_following_view fav_position cat_contacts cat_saves last_user_contact last_user_fav
+after_anchor cat_session cross_paths cross_step cross_distinct cross_support cross_region
+transition_1h transition_day nearest_seconds last_peer_event last_own_seed cross_total
+cross_outside cross_similarity cross_msg cross_match cross_vote cross_recent_rate
+sales_24h other_views own_share cat_id_hash score_all pool_rank later_rate delay_rate
+fav_rate post_save msg_day skip_rate user_age known_last known_contacts loc_mass_ratio
+loc_nearby loc_primary competition local_penetration local_contact local_reach total_supply
+total_msg_rate total_velocity p15min unique_day fresh_day demand normalized_demand exposure
+weighted_reach mean_dwell buyer_activity expected_conversion expected_favs conversion_vs_group
+day_exposure time_rate walk walk_two walk_two_paths walk_share_two self_total self_max
+self_dwell self_sum_ratio self_focus_ratio self_view_share self_norm_both self_session
+self_adjacent self_save_delay self_save_after self_previous self_between

@@ -1,0 +1,7 @@
+/data/
+/work/
+.venv/
+__pycache__/
+*.parquet
+*.7z.*
+*.zip
